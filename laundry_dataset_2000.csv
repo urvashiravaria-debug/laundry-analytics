@@ -1,0 +1,2001 @@
+Segment,Age_Group,City_Tier,Laundry_Frequency_per_week,Monthly_Spend,Adoption_Likelihood
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Family,45+,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 1,4,3000+,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,45+,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,35-44,Tier 3,2,0-300,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Family,35-44,Tier 1,4,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Budget,35-44,Tier 2,2,0-300,Maybe
+Budget,35-44,Tier 2,2,0-300,Maybe
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 1,2,300-800,Maybe
+Student,18-24,Tier 2,2,800-1500,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,45+,Tier 2,4,3000+,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,35-44,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 2,4,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Budget,25-34,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Family,45+,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Budget,25-34,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,35-44,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,35-44,Tier 3,4,1500-3000,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 2,4,3000+,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 2,4,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Budget,25-34,Tier 2,1,0-300,Maybe
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,25-34,Tier 2,1,0-300,Unlikely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,4,3000+,Maybe
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Budget,25-34,Tier 3,1,300-800,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,45+,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,4,800-1500,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Family,45+,Tier 3,3,3000+,Maybe
+Family,45+,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Family,45+,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Family,45+,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Family,35-44,Tier 3,4,3000+,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Budget,35-44,Tier 2,2,0-300,Unlikely
+Family,35-44,Tier 3,4,3000+,Maybe
+Family,35-44,Tier 3,4,1500-3000,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Budget,35-44,Tier 2,1,0-300,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 2,4,3000+,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 3,4,1500-3000,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,45+,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 1,3,3000+,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Budget,25-34,Tier 2,1,0-300,Unlikely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,3,800-1500,Maybe
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Family,35-44,Tier 2,3,3000+,Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 3,4,3000+,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 1,2,800-1500,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,45+,Tier 1,4,3000+,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 2,3,3000+,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Budget,25-34,Tier 2,2,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Budget,35-44,Tier 2,1,300-800,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 2,4,3000+,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Family,45+,Tier 3,3,3000+,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Family,35-44,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 2,3,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Family,45+,Tier 2,4,3000+,Maybe
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,45+,Tier 3,4,3000+,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Student,18-24,Tier 2,4,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Budget,35-44,Tier 3,1,300-800,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Budget,35-44,Tier 2,2,0-300,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 3,3,3000+,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 2,3,3000+,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Budget,35-44,Tier 2,2,0-300,Maybe
+Family,45+,Tier 1,3,1500-3000,Likely
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Budget,25-34,Tier 3,2,300-800,Maybe
+Family,45+,Tier 3,4,1500-3000,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,45+,Tier 2,3,1500-3000,Maybe
+Family,45+,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 1,3,3000+,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Budget,25-34,Tier 3,2,0-300,Maybe
+Student,18-24,Tier 2,3,800-1500,Likely
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,3000+,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Budget,25-34,Tier 2,1,0-300,Unlikely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,45+,Tier 1,4,3000+,Maybe
+Student,18-24,Tier 1,4,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 3,3,3000+,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,3,3000+,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,45+,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 1,4,3000+,Maybe
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,45+,Tier 3,4,3000+,Maybe
+Family,45+,Tier 2,3,1500-3000,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 2,4,800-1500,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Student,18-24,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Budget,35-44,Tier 3,1,300-800,Maybe
+Family,45+,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Budget,25-34,Tier 2,1,300-800,Unlikely
+Family,45+,Tier 3,3,1500-3000,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Family,45+,Tier 1,4,3000+,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 3,4,3000+,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Budget,25-34,Tier 2,2,300-800,Maybe
+Family,45+,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Budget,25-34,Tier 3,2,0-300,Maybe
+Family,35-44,Tier 2,3,3000+,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Family,35-44,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Family,45+,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Family,35-44,Tier 2,4,3000+,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Family,45+,Tier 3,3,3000+,Maybe
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Budget,25-34,Tier 3,1,300-800,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Budget,35-44,Tier 2,2,0-300,Unlikely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Budget,35-44,Tier 2,2,0-300,Unlikely
+Budget,35-44,Tier 3,1,300-800,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Family,35-44,Tier 1,3,3000+,Likely
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Budget,25-34,Tier 3,2,0-300,Maybe
+Budget,35-44,Tier 3,2,0-300,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Budget,35-44,Tier 3,2,0-300,Unlikely
+Budget,35-44,Tier 2,1,0-300,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Budget,35-44,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,35-44,Tier 2,3,3000+,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Budget,35-44,Tier 3,2,0-300,Unlikely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Family,45+,Tier 3,4,1500-3000,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Family,45+,Tier 3,4,3000+,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 2,3,1500-3000,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,4,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Budget,35-44,Tier 2,1,0-300,Maybe
+Budget,35-44,Tier 3,1,0-300,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,45+,Tier 3,3,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,25-34,Tier 3,1,300-800,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,45+,Tier 2,4,3000+,Maybe
+Student,18-24,Tier 2,3,800-1500,Maybe
+Family,45+,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Family,35-44,Tier 1,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,35-44,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 1,2,800-1500,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,3000+,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Budget,25-34,Tier 2,1,300-800,Unlikely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,800-1500,Maybe
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Family,35-44,Tier 1,4,3000+,Maybe
+Budget,35-44,Tier 3,1,300-800,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Budget,35-44,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 2,3,800-1500,Maybe
+Budget,25-34,Tier 2,1,0-300,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Budget,35-44,Tier 3,2,0-300,Unlikely
+Family,35-44,Tier 2,3,3000+,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 1,4,3000+,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 3,4,3000+,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 1,4,3000+,Maybe
+Professional,35-44,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,45+,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Budget,25-34,Tier 3,1,300-800,Maybe
+Family,45+,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Budget,35-44,Tier 3,2,0-300,Unlikely
+Budget,35-44,Tier 3,1,300-800,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Budget,25-34,Tier 3,2,0-300,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 1,4,3000+,Maybe
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,45+,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 1,2,800-1500,Likely
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Family,45+,Tier 3,4,3000+,Maybe
+Family,35-44,Tier 1,4,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Family,45+,Tier 1,4,3000+,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Budget,35-44,Tier 3,2,0-300,Unlikely
+Family,35-44,Tier 1,3,3000+,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 2,4,3000+,Likely
+Family,35-44,Tier 3,3,3000+,Maybe
+Family,35-44,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 3,2,300-800,Maybe
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Family,45+,Tier 3,3,3000+,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 3,4,3000+,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,45+,Tier 2,3,1500-3000,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 2,3,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,25-34,Tier 2,1,0-300,Unlikely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 2,4,3000+,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,3,800-1500,Maybe
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,35-44,Tier 1,3,3000+,Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Family,45+,Tier 3,4,3000+,Maybe
+Family,35-44,Tier 1,4,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 2,1,300-800,Unlikely
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Budget,35-44,Tier 2,2,300-800,Unlikely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Family,45+,Tier 1,3,3000+,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Budget,25-34,Tier 2,1,0-300,Maybe
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,45+,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Family,45+,Tier 2,3,3000+,Likely
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Family,45+,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 2,4,3000+,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 2,2,1500-3000,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Family,35-44,Tier 3,3,3000+,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,4,800-1500,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 2,4,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Budget,35-44,Tier 2,1,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 1,4,3000+,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 2,4,3000+,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Budget,25-34,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 3,4,3000+,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 1,3,3000+,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Student,18-24,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Budget,35-44,Tier 3,2,0-300,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,35-44,Tier 2,2,0-300,Unlikely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,45+,Tier 1,3,3000+,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,35-44,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Budget,25-34,Tier 2,2,300-800,Unlikely
+Student,18-24,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Budget,25-34,Tier 3,2,300-800,Unlikely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Family,45+,Tier 1,4,3000+,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Student,18-24,Tier 1,2,800-1500,Maybe
+Student,18-24,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,35-44,Tier 3,4,3000+,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 2,2,0-300,Maybe
+Student,18-24,Tier 1,2,800-1500,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Budget,35-44,Tier 3,2,300-800,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,3,800-1500,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 2,3,800-1500,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Budget,25-34,Tier 2,1,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Family,45+,Tier 1,4,3000+,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 3,3,3000+,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Budget,35-44,Tier 3,2,0-300,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,45+,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Budget,25-34,Tier 3,2,300-800,Maybe
+Family,35-44,Tier 2,4,3000+,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Budget,25-34,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Budget,25-34,Tier 3,2,0-300,Unlikely
+Family,35-44,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,3,800-1500,Maybe
+Family,35-44,Tier 2,4,3000+,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 2,3,1500-3000,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Budget,35-44,Tier 2,1,0-300,Maybe
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Budget,25-34,Tier 2,1,0-300,Unlikely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Family,45+,Tier 2,4,1500-3000,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 2,4,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Budget,35-44,Tier 3,2,0-300,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,45+,Tier 1,4,3000+,Maybe
+Family,35-44,Tier 2,4,3000+,Maybe
+Family,35-44,Tier 2,3,3000+,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 3,3,3000+,Maybe
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,35-44,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,800-1500,Maybe
+Professional,25-34,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 2,3,3000+,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 2,4,3000+,Maybe
+Family,35-44,Tier 2,4,3000+,Maybe
+Budget,35-44,Tier 3,2,0-300,Maybe
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Budget,25-34,Tier 3,1,0-300,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,45+,Tier 2,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 1,3,3000+,Likely
+Budget,35-44,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Student,18-24,Tier 2,3,800-1500,Maybe
+Family,35-44,Tier 1,4,3000+,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Budget,25-34,Tier 3,1,0-300,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 2,3,800-1500,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Family,45+,Tier 2,4,1500-3000,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Family,45+,Tier 1,3,3000+,Maybe
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Budget,35-44,Tier 2,1,0-300,Maybe
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 2,3,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,45+,Tier 1,4,3000+,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Budget,25-34,Tier 3,1,0-300,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,35-44,Tier 2,3,3000+,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 2,2,0-300,Unlikely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Budget,35-44,Tier 3,2,300-800,Unlikely
+Student,18-24,Tier 2,3,300-800,Maybe
+Budget,25-34,Tier 3,2,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,45+,Tier 3,4,3000+,Maybe
+Professional,35-44,Tier 1,3,1500-3000,Likely
+Budget,35-44,Tier 2,2,0-300,Maybe
+Budget,35-44,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 2,2,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,45+,Tier 2,4,3000+,Likely
+Professional,35-44,Tier 2,3,1500-3000,Very Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Family,45+,Tier 2,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Budget,25-34,Tier 3,2,300-800,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 1,4,3000+,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,45+,Tier 1,3,3000+,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Family,35-44,Tier 3,3,3000+,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,45+,Tier 1,3,3000+,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 1,3,3000+,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Budget,35-44,Tier 3,1,0-300,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,45+,Tier 1,4,3000+,Maybe
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 2,3,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,45+,Tier 2,3,3000+,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 1,4,3000+,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 1,2,1500-3000,Very Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Budget,35-44,Tier 3,1,300-800,Unlikely
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Professional,25-34,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Family,35-44,Tier 3,4,3000+,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Budget,25-34,Tier 3,2,0-300,Maybe
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Family,35-44,Tier 2,3,3000+,Likely
+Family,35-44,Tier 3,3,3000+,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Professional,35-44,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,45+,Tier 2,3,1500-3000,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 1,2,300-800,Maybe
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 1,2,800-1500,Maybe
+Premium,35-44,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 2,4,3000+,Maybe
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 2,3,3000+,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,4,800-1500,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Family,35-44,Tier 1,3,3000+,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 3,4,1500-3000,Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Professional,25-34,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Family,35-44,Tier 2,4,3000+,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Premium,25-34,Tier 1,2,3000+,Very Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Family,35-44,Tier 2,4,3000+,Maybe
+Professional,35-44,Tier 1,2,800-1500,Very Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Family,35-44,Tier 3,3,1500-3000,Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Professional,35-44,Tier 2,3,1500-3000,Likely
+Budget,25-34,Tier 2,2,0-300,Maybe
+Student,18-24,Tier 1,2,800-1500,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Budget,25-34,Tier 2,1,300-800,Maybe
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,2,800-1500,Likely
+Budget,25-34,Tier 2,2,0-300,Maybe
+Family,35-44,Tier 1,4,3000+,Likely
+Student,18-24,Tier 2,2,300-800,Maybe
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Budget,35-44,Tier 2,2,0-300,Unlikely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Budget,35-44,Tier 2,1,0-300,Unlikely
+Student,18-24,Tier 1,3,800-1500,Maybe
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Likely
+Family,35-44,Tier 2,3,1500-3000,Likely
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Budget,35-44,Tier 2,2,0-300,Maybe
+Student,18-24,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 2,4,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 2,3,3000+,Maybe
+Family,35-44,Tier 3,3,3000+,Likely
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Budget,35-44,Tier 2,1,0-300,Maybe
+Family,45+,Tier 3,4,3000+,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Student,18-24,Tier 1,4,800-1500,Likely
+Family,45+,Tier 3,4,1500-3000,Likely
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Professional,35-44,Tier 2,3,800-1500,Likely
+Family,45+,Tier 2,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 2,2,1500-3000,Very Likely
+Family,45+,Tier 2,4,1500-3000,Likely
+Family,45+,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 1,3,300-800,Maybe
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 1,4,3000+,Maybe
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 1,4,3000+,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Budget,35-44,Tier 2,1,300-800,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 2,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Maybe
+Budget,35-44,Tier 3,1,0-300,Unlikely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Family,35-44,Tier 1,3,1500-3000,Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,1500-3000,Very Likely
+Professional,35-44,Tier 2,3,800-1500,Very Likely
+Family,45+,Tier 2,3,3000+,Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Professional,35-44,Tier 2,2,800-1500,Very Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,35-44,Tier 1,4,1500-3000,Likely
+Family,45+,Tier 1,3,1500-3000,Likely
+Family,35-44,Tier 2,4,3000+,Likely
+Student,18-24,Tier 1,4,300-800,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,4,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,35-44,Tier 1,2,800-1500,Likely
+Family,45+,Tier 3,4,1500-3000,Maybe
+Family,35-44,Tier 3,4,1500-3000,Maybe
+Family,45+,Tier 2,3,1500-3000,Likely
+Professional,35-44,Tier 1,2,1500-3000,Likely
+Professional,25-34,Tier 1,2,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Professional,25-34,Tier 1,3,800-1500,Likely
+Professional,25-34,Tier 1,2,800-1500,Likely
+Student,18-24,Tier 2,3,300-800,Maybe
+Student,18-24,Tier 2,3,300-800,Likely
+Professional,25-34,Tier 2,2,1500-3000,Likely
+Family,35-44,Tier 3,3,1500-3000,Likely
+Premium,35-44,Tier 1,3,3000+,Very Likely
+Budget,25-34,Tier 2,1,300-800,Unlikely
+Family,35-44,Tier 2,3,3000+,Maybe
+Professional,25-34,Tier 1,2,800-1500,Likely
+Family,35-44,Tier 2,4,1500-3000,Maybe
+Family,45+,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 2,2,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Family,35-44,Tier 3,4,1500-3000,Likely
+Professional,25-34,Tier 2,3,800-1500,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Professional,25-34,Tier 2,3,1500-3000,Very Likely
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Professional,25-34,Tier 1,3,800-1500,Very Likely
+Student,18-24,Tier 2,2,800-1500,Maybe
+Student,18-24,Tier 1,4,300-800,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Student,18-24,Tier 1,2,300-800,Likely
+Professional,25-34,Tier 1,2,800-1500,Very Likely
+Student,18-24,Tier 2,2,300-800,Likely
+Budget,25-34,Tier 3,1,300-800,Unlikely
+Student,18-24,Tier 1,4,800-1500,Likely
+Professional,25-34,Tier 2,2,800-1500,Very Likely
+Budget,35-44,Tier 3,1,0-300,Maybe
+Family,45+,Tier 3,4,1500-3000,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 3,3,1500-3000,Likely
+Professional,25-34,Tier 1,3,1500-3000,Very Likely
+Professional,35-44,Tier 1,3,1500-3000,Very Likely
+Student,18-24,Tier 1,4,800-1500,Maybe
+Student,18-24,Tier 2,4,300-800,Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Professional,35-44,Tier 1,3,800-1500,Likely
+Professional,35-44,Tier 1,3,800-1500,Very Likely
+Family,45+,Tier 1,3,1500-3000,Maybe
+Family,35-44,Tier 3,3,1500-3000,Maybe
+Student,18-24,Tier 1,4,300-800,Maybe
+Family,35-44,Tier 1,3,1500-3000,Likely
+Student,18-24,Tier 1,3,300-800,Maybe
+Family,35-44,Tier 1,3,3000+,Maybe
+Family,35-44,Tier 2,3,1500-3000,Maybe
+Premium,25-34,Tier 1,3,3000+,Very Likely
+Student,18-24,Tier 1,3,300-800,Likely
+Student,18-24,Tier 2,3,300-800,Likely
+Student,18-24,Tier 1,3,800-1500,Likely
